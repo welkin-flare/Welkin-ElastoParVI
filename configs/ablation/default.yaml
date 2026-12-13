@@ -1,0 +1,35 @@
+base_config: configs/train/fparvi.yaml
+output_dir: outputs/ablations
+
+experiments:
+  - name: fparvi_rff
+    kind: fparvi
+    dataset_path: data/forward/shallow_single_n100_noise05_full_coverage.npz
+    use_rff: true
+
+  - name: fparvi_mlp
+    kind: fparvi
+    dataset_path: data/forward/shallow_single_n100_noise05_full_coverage.npz
+    use_rff: false
+
+  - name: weight_bpinn
+    kind: weight_bpinn
+    dataset_path: data/forward/shallow_single_n100_noise05_full_coverage.npz
+    use_rff: true
+    weight_prior_std: 1.0
+    weight_prior_scale: 0.25
+
+  - name: fparvi_occlusion
+    kind: fparvi
+    dataset_path: data/forward/shallow_single_n100_noise05_right_occlusion.npz
+    use_rff: true
+
+  - name: fparvi_deep_double
+    kind: fparvi
+    dataset_path: data/forward/deep_double_n100_noise05_full_coverage.npz
+    use_rff: true
+
+  - name: fparvi_irregular
+    kind: fparvi
+    dataset_path: data/forward/irregular_tumor_n100_noise05_full_coverage.npz
+    use_rff: true

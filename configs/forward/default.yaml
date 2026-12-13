@@ -1,0 +1,30 @@
+output_dir: data/forward
+mesh:
+  nx: 64
+  ny: 64
+  nu: 0.45
+  pressure: 1.0
+  residual_tol: 1.0e-6
+
+background_modulus: 10.0
+transition_width: 0.015
+
+phantoms:
+  - shallow_single
+  - deep_double
+  - irregular_tumor
+
+sampling:
+  n_obs: 100
+  noise_levels: [0.0, 0.01, 0.05, 0.10]
+  seed: 42
+  y_min_margin: 0.02
+  x_margin: 0.02
+
+blind_zones:
+  - name: full_coverage
+    kind: none
+    params: []
+  - name: right_occlusion
+    kind: rect
+    params: [0.55, 0.95, 0.20, 0.75]

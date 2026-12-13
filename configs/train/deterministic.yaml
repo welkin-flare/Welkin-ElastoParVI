@@ -1,0 +1,33 @@
+dataset_path: data/forward/shallow_single_n100_noise05_full_coverage.npz
+output_dir: outputs/deterministic
+
+model:
+  disp_width: 64
+  disp_depth: 4
+  mod_width: 64
+  mod_depth: 4
+  activation: tanh
+  use_rff: true
+  rff_features: 32
+  rff_sigma: 0.6
+  z_clip: 5.0
+
+training:
+  steps: 8000
+  learning_rate: 2.0e-3
+  lr_decay_steps: 8000
+  lr_alpha: 0.05
+  n_col: 1024
+  n_bc_top: 128
+  n_bc_side: 128
+  w_obs: 500.0
+  w_pde: 1.0
+  w_bc: 20.0
+  grad_clip_norm: 5.0
+  lbfgs_steps: 1500
+  lbfgs_memory_size: 20
+  lbfgs_grid_n: 48
+  lbfgs_bc_n: 128
+  lbfgs_log_every: 250
+  log_every: 500
+  seed: 42

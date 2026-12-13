@@ -1,0 +1,58 @@
+# Project-specific private documents
+Protocol.md
+ARCHITECTURE.md
+
+# Vim swap, backup, undo, and session files
+*.swp
+*.swo
+*.swn
+*.un~
+*~
+.*.sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Experiment artifacts, checkpoints, and large data
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.h5
+*.hdf5
+outputs/
+checkpoints/
+runs/
+logs/
+wandb/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

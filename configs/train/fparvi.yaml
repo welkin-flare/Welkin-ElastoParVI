@@ -1,0 +1,51 @@
+dataset_path: data/forward/shallow_single_n100_noise05_full_coverage.npz
+output_dir: outputs/fparvi
+
+model:
+  disp_width: 80
+  disp_depth: 4
+  disp_activation: gelu
+  disp_use_rff: true
+  disp_rff_features: 24
+  disp_rff_sigma: 0.45
+  mod_width: 64
+  mod_depth: 4
+  activation: tanh
+  use_rff: true
+  rff_features: 48
+  rff_sigma: 0.85
+  z_clip: 5.0
+
+training:
+  n_particles: 16
+  steps: 8000
+  learning_rate: 2.0e-3
+  lr_decay_steps: 8000
+  lr_alpha: 0.05
+  n_col: 768
+  n_gp_col: 256
+  n_bc_top: 64
+  n_bc_side: 64
+  sigma_obs: null
+  sigma_obs_min: 0.022
+  sigma_pde: 0.25
+  sigma_bc: 0.045
+  gp_alpha: 1.1
+  gp_lengthscale: 0.09
+  gp_jitter: 3.0e-3
+  gp_prior_weight: 0.22
+  phys_grad_scale: 0.0625
+  phys_warmup_steps: 2500
+  phys_scale_init_frac: 0.15
+  use_rar: true
+  rar_pool_size: 2048
+  repulsion_init: 0.05
+  repulsion_final: 0.65
+  repulsion_warmup_steps: 2000
+  eps_h: 1.0e-6
+  grad_clip_norm: 200.0
+  corner_margin: 0.02
+  side_bottom_margin: 0.12
+  interior_bottom_margin: 0.06
+  log_every: 1000
+  seed: 42
