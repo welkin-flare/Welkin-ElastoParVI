@@ -25,7 +25,7 @@ $$\nabla \cdot \boldsymbol{\sigma}(\mathbf{x}) = \mathbf{0}, \quad \boldsymbol{\
 
 $$\boldsymbol{\phi}(\mathbf{f}_i) = \frac{1}{M} \sum_{j=1}^M \Big[ k_{\text{svgd}}(\mathbf{f}_j, \mathbf{f}_i) \nabla_{\mathbf{f}_j} \log p(\mathbf{f}_j \mid \mathcal{D}) + \nabla_{\mathbf{f}_j} k_{\text{svgd}}(\mathbf{f}_j, \mathbf{f}_i) \Big]$$
 
-> 注：其中物理残差项经参数空间解耦耦合（详见 [Protocol.md](Protocol.md) 与 [ARCHITECTURE.md](ARCHITECTURE.md)）。
+> 注：其中物理残差项经参数空间解耦耦合（详见 [Protocol.md](Protocol.md)。
 
 ## 研发路线图
 
